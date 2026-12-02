@@ -1,0 +1,5 @@
+{
+  "name": "washi-theme",
+  "owner": { "name": "Cheeseballa" },
+  "plugins": [{ "name": "washi-theme", "source": "./" }]
+}
